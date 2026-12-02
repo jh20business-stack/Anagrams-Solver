@@ -1,0 +1,5 @@
+Paste these two lines into PowerShell:
+
+cd "C:\Users\jayde\OneDrive\Desktop\python\Projects\Anagrams solver"
+python 1.py
+
